@@ -7,6 +7,12 @@ Coffee
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Brew & Bean | Coffee House</title>
+<meta property="og:title" content="Brew & Bean ☕">
+<meta property="og:description" content="Sip. Relax. Repeat.">
+<meta property="og:image" content="https://belabean.github.io/brewandbean/images.jpeg">
+<meta property="og:url" content="https://belabean.github.io/brewandbean/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 
 <style>
 * {
