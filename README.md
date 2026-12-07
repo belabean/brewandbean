@@ -121,4 +121,4 @@
   </main>
   <footer><p>© 2026 Brew & Bean. All rights reserved.</p><p>Sip. Relax. Repeat. ☕</p></footer>
 </body>
-</html>
+</html> 
