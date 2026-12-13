@@ -101,6 +101,7 @@
         <p class="section-intro">Find your perfect cup. Choose a classic favourite or try something different.</p>
         <div class="menu-grid">
           <article class="coffee-card"><img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=700" alt="Cappuccino"><div class="coffee-info"><h3>Cappuccino</h3><p>Rich espresso with creamy milk.</p><div class="price">₹149</div></div></article>
+          img src="YOUR_UNSPLASH_URL" alt="Cappuccino" style="width:100%;height:180px;object-fit:cover">.
           <article class="coffee-card"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=700" alt="Iced latte"><div class="coffee-info"><h3>Iced Latte</h3><p>Chilled coffee with smooth milk.</p><div class="price">₹169</div></div></article>
           <article class="coffee-card"><img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=700" alt="Americano"><div class="coffee-info"><h3>Americano</h3><p>Strong and classic black coffee.</p><div class="price">₹119</div></div></article>
           <article class="coffee-card"><img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=700" alt="Mocha"><div class="coffee-info"><h3>Mocha</h3><p>Chocolate and coffee in one cup.</p><div class="price">₹189</div></div></article>
